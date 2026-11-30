@@ -1,0 +1,4 @@
+__pycache__/
+.addons-path
+.vscode/settings.json
+dist/

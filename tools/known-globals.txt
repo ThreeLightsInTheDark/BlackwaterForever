@@ -1,0 +1,12 @@
+# Globals the addon's code reads or writes, for tools/check.py: WoW API, Lua, Auctionator, and the addon's own saved
+# variables and public table. One per line, sorted; lines starting with # are comments.
+Auctionator
+BlackwaterForever
+BlackwaterForeverDB
+CreateAndInitFromMixin
+CreateFrame
+ipairs
+setmetatable
+tostring
+UnitFactionGroup
+WHITE_FONT_COLOR

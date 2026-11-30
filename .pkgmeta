@@ -1,0 +1,12 @@
+package-as: BlackwaterForever
+
+ignore:
+  - deploy.sh
+  - tools
+  - README.md
+  - Media/icon.png
+  - Media/icon.svg
+
+manual-changelog:
+  filename: RELEASE-NOTES.md
+  markup-type: markdown

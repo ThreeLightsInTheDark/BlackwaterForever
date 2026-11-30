@@ -1,0 +1,5 @@
+{
+    "namespace": "BW",
+    "shared": ["Core/"],
+    "not_loaded": []
+}

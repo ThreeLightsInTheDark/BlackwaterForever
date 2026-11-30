@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Blackwater Forever
+## Notes: Keeps Auctionator's prices for your faction's auction house and the Blackwater (neutral) auction house apart, and shows both on its item tooltips.
+## Author: ThreeLights
+## X-License: GPL-3.0-only
+## Version: 0.1.0
+## Category: Auctions
+## IconTexture: Interface\AddOns\BlackwaterForever\Media\icon
+## SavedVariables: BlackwaterForeverDB
+## Dependencies: Auctionator
+
+Locales\enUS.lua
+
+Core\Prices.lua
+
+Tooltips\Auctionator.lua
